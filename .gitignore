@@ -1,3 +1,21 @@
+@'
+# Entornos virtuales
 .venv/
+venv/
+
+# Archivos temporales de Python
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Configuracion de VS Code
+.vscode/
+
+# Respaldos
+respaldo_*/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+'@ | Set-Content .gitignore -Encoding ascii

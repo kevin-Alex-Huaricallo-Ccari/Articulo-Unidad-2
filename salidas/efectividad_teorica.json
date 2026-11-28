@@ -1,0 +1,10 @@
+{
+  "frecuencia": "contratos iniciados con cotización diaria; contratos no superpuestos",
+  "escenario": "TEÓRICO: importador, 1 USD, hedge 100%, tasas interbancarias proxy, sin costos",
+  "n_operaciones": 127,
+  "formula": "HE = 1 - Var(F_t - S_t) / Var(S_T - S_t)",
+  "excluidas_vencimiento_fuera_periodo": 17,
+  "excluidas_sin_valoracion_dentro_periodo": 0,
+  "advertencia": "No mide efectividad real de una empresa. No usa saldos agregados como cotizaciones. No certifica efectividad contable.",
+  "HE_teorica": 0.9944584365370434
+}

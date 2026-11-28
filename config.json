@@ -1,0 +1,21 @@
+{
+  "inicio": "2015-01-01",
+  "fin": "2025-12-31",
+  "inicio_premuestra_diaria": "2014-10-01",
+  "plazo_dias": 30,
+  "base_dias": 360,
+  "ventana_volatilidad_dias": 21,
+  "saldo_modo": "rezago_mensual_t1",
+  "saldo_definicion": "neto_total",
+  "indicadores_al_cierre": true,
+  "series_diarias": {
+    "tc_spot": "PD04638PD",
+    "tasa_mn": "PD04692MD",
+    "tasa_me": "PD04693MD"
+  },
+  "series_saldos": {
+    "saldo_compras": "PN09544TM",
+    "saldo_ventas": "PN09547TM",
+    "posicion_neta_forwards": "PN09550TM"
+  }
+}
